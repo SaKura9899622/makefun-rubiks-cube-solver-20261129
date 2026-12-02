@@ -2,7 +2,7 @@
 // "Build the best Rubik's Cube solver, 29 November 2026".
 // Reads /input/<id>/cube.txt (54-letter Kociemba facelets) and writes
 // /output/<id>/solution.txt (half-turn-metric moves and a newline).
-// Search is node-budgeted, never clock-budgeted, so two runs match byte for byte.cn
+// Search is node-budgeted, never clock-budgeted, so two runs match byte for byte.cc
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { Cube } from './cube.mjs';
